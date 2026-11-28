@@ -9,6 +9,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | File | |
 | --- | --- |
 | [`Addition.py`](./Addition.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=dinamyte000-cmd/python-practice/main/Addition.py) |
+| [`Tech-number.py`](./Tech-number.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=dinamyte000-cmd/python-practice/main/Tech-number.py) |
 | [`main.py`](./main.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=dinamyte000-cmd/python-practice/main/main.py) |
 | [`untitled.py`](./untitled.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=dinamyte000-cmd/python-practice/main/untitled.py) |
 | [`untitled1.py`](./untitled1.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=dinamyte000-cmd/python-practice/main/untitled1.py) |
